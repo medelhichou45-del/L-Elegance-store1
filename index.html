@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الأناقة - متجر الإكسسوارات ومستحضرات التجميل والعطور والعناية الشخصية">
+  <title>golden glow</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark">L</span>
+      <span><strong>الأناقة</strong><small>Golden Glow</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">الرئيسية</a>
+      <a href="#accessories">الإكسسوارات</a>
+      <a href="#makeup">الواقي الشمسي</a>
+      <a href="#perfumes">العطور</a>
+      <a href="#hygiene">العناية والنظافة</a>
+      <a href="#offers">العروض</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">L'ÉLÉGANCE • BEAUTY & STYLE</p>
+        <h1>Golden Glow<br><span></span></h1>
+        <p class="hero-text">اكتشفي تشكيلتنا المختارة من الإكسسوارات والعطور ومستحضرات التجميل ومنتجات العناية.</p>
+        <a class="gold-button" href="#categories">اكتشفي المتجر</a>
+      </div>
+      <div class="hero-decoration" aria-hidden="true">
+        <div class="gold-ring"></div><div class="hero-letter">L</div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <p class="eyebrow">OUR COLLECTIONS</p>
+        <h2>تصفحي أقسام المتجر</h2>
+        <p>اختاري القسم الذي تبحثين عنه</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#accessories"><span>01</span><h3>الإكسسوارات</h3><small>لمسات تكمل أناقتك</small></a>
+        <a class="category-card" href="#makeup"><span>02</span><h3>واقي الشمس</h3><small>جمالك يستحق الأفضل</small></a>
+        <a class="category-card" href="#perfumes"><span>03</span><h3>العطور</h3><small>اتركي أثراً جميلاً</small></a>
+        <a class="category-card" href="#hygiene"><span>04</span><h3>العناية والنظافة</h3><small>اهتمي بنفسك كل يوم</small></a>
+      </div>
+    </section>
+
+    <div id="productSections"></div>
+
+    <section class="contact-band">
+      <p class="eyebrow">CONTACT & ORDER</p>
+      <h2>وجدتِ ما أعجبك؟</h2>
+      <p>تواصلي معنا عبر واتساب للاستفسار أو تقديم طلبك.</p>
+      <a class="gold-button" id="mainWhatsapp" href="#" target="_blank" rel="noopener">تواصلي عبر واتساب</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">L</span><span><strong>الأناقة</strong><small>L'ÉLÉGANCE</small></span></a>
+    <p>الأناقة تبدأ من التفاصيل</p>
+    <div class="social-links" id="socialLinks"></div>
+    <small class="copyright">© <span id="year"></span> الأناقة - جميع الحقوق محفوظة</small>
+  </footer>
+
+  <script src="categories/accessories/accessories.js"></script>
+  <script src="categories/makeup/makeup.js"></script>
+  <script src="categories/perfumes/perfumes.js"></script>
+  <script src="categories/hygiene/hygiene.js"></script>
+  <script src="categories/offers/offers.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
